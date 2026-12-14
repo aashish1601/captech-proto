@@ -1,0 +1,39 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "offerflow-client-side-solution",
+    "id": "0ab28cab-ae7b-4805-bae6-33e9d580d1ab",
+    "version": "1.0.0.0",
+    "includeClientSideAssets": true,
+    "skipFeatureDeployment": true,
+    "developer": {
+      "name": "",
+      "websiteUrl": "",
+      "privacyUrl": "",
+      "termsOfUseUrl": "",
+      "mpnId": "Undefined-1.24.2"
+    },
+    "metadata": {
+      "shortDescription": {
+        "default": "offerflow description"
+      },
+      "longDescription": {
+        "default": "offerflow description"
+      },
+      "screenshotPaths": [],
+      "videoUrl": "",
+      "categories": []
+    },
+    "features": [
+      {
+        "title": "offerflow Feature",
+        "description": "The feature that activates elements of the offerflow solution.",
+        "id": "c36bd1b2-1007-4d56-b1f1-7bf8d86307e7",
+        "version": "1.0.0.0"
+      }
+    ]
+  },
+  "paths": {
+    "zippedPackage": "solution/offerflow.sppkg"
+  }
+}
